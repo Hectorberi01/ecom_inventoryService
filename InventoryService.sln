@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryService", "InventoryService\InventoryService.csproj", "{1934CCE4-D19D-4585-8DF7-E0FC089DE2ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1934CCE4-D19D-4585-8DF7-E0FC089DE2ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1934CCE4-D19D-4585-8DF7-E0FC089DE2ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1934CCE4-D19D-4585-8DF7-E0FC089DE2ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1934CCE4-D19D-4585-8DF7-E0FC089DE2ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

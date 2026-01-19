@@ -1,0 +1,30 @@
+version: '3.9'
+
+services:
+  inventory_service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: inventory_service
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      Kafka__BootstrapServers: "broker:9092"
+      ASPNETCORE_URLS: "http://0.0.0.0:5004"
+      
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.inventory.rule=PathPrefix(`/api/v1/inventory`)"
+      - "traefik.http.routers.inventory.entrypoints=web"
+      - "traefik.http.routers.inventory.middlewares=gzip@file,security-headers@file"
+      - "traefik.http.middlewares.inventory.stripprefix.prefixes=/api/inventory"
+      - "traefik.http.services.inventory.loadbalancer.server.port=5018"
+      
+    ports:
+      - "5018:5018"
+    networks:
+      - ecom_net
+    restart: always
+
+networks:
+  ecom_net:
+    external: true
